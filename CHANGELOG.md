@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 Beta 2 (unreleased)
+
+- the add-on now links to its support thread on xenforo.com from the add-on list in the control
+  panel
+- the README says more plainly what the fault commands create, and that they are for a test
+  forum only
+
 ## 1.0.0 Beta 1 (2026-11-30)
 
 - first public release: read-only REST API endpoints for a forum's operational state, behind a
