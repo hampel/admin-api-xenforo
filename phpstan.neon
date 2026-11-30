@@ -5,6 +5,10 @@ parameters:
     # Level 9 reported 311 errors on 2026-10-24, every one about a mixed value: XenForo's database
     # adapter returns rows untyped, and the repositories cast each column they read. Proving each
     # column's type before its cast would catch nothing the cast does not already handle.
+    # Measured again on 2026-11-30 with the extension's 0.11 line, which types far more of core:
+    # level 9 reported 338 and level 10 437, still all mixed. Two in five are casting a row's
+    # column; most of the rest pass one on. Level 10 adds a static:: constant read as mixed, since
+    # a subclass could redefine it. None was a defect, so none is worth a docblock claim to silence.
     level: 8
 
     # The add-on's PHP floor. PHPStan reports syntax newer than this, which the suite, running
