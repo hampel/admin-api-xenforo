@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d321a86555c5fea7d8cafedc2551adee",
+    "content-hash": "d15d6fad72a2a4d02f0c89242de00af2",
     "packages": [],
     "packages-dev": [
         {
@@ -65,16 +65,16 @@
         },
         {
             "name": "hampel/xenforo-phpstan",
-            "version": "0.10.9",
+            "version": "0.11.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hampel/xenforo-phpstan.git",
-                "reference": "547496c8669191eb52c5e335522535b0bb839d61"
+                "reference": "6e0fa6cc44dcc02599b24c5bdc45618f276ef4bd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hampel/xenforo-phpstan/zipball/547496c8669191eb52c5e335522535b0bb839d61",
-                "reference": "547496c8669191eb52c5e335522535b0bb839d61",
+                "url": "https://api.github.com/repos/hampel/xenforo-phpstan/zipball/6e0fa6cc44dcc02599b24c5bdc45618f276ef4bd",
+                "reference": "6e0fa6cc44dcc02599b24c5bdc45618f276ef4bd",
                 "shasum": ""
             },
             "require": {
@@ -125,33 +125,33 @@
                 "issues": "https://github.com/hampel/xenforo-phpstan/issues",
                 "source": "https://github.com/hampel/xenforo-phpstan"
             },
-            "time": "2026-11-22T11:25:19+00:00",
-            "published-time": "2026-11-22T11:26:54+00:00"
+            "time": "2026-11-30T01:01:30+00:00",
+            "published-time": "2026-11-30T01:08:48+00:00"
         },
         {
             "name": "hampel/xenforo-test-framework",
-            "version": "5.41.3",
+            "version": "5.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hampel/xenforo-test-framework.git",
-                "reference": "a04a07ea28790f086cc4ff80652d7feb16ca90a0"
+                "reference": "b676fd32e187f04337669d2101b52fa93db2a779"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hampel/xenforo-test-framework/zipball/a04a07ea28790f086cc4ff80652d7feb16ca90a0",
-                "reference": "a04a07ea28790f086cc4ff80652d7feb16ca90a0",
+                "url": "https://api.github.com/repos/hampel/xenforo-test-framework/zipball/b676fd32e187f04337669d2101b52fa93db2a779",
+                "reference": "b676fd32e187f04337669d2101b52fa93db2a779",
                 "shasum": ""
             },
             "require": {
                 "mockery/mockery": "^1.6.10",
                 "php": ">=8.3.0",
-                "phpunit/phpunit": "^10.5|^11.0|^12.0"
+                "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0"
             },
             "conflict": {
                 "league/flysystem-memory": ">=2.0"
             },
             "require-dev": {
-                "hampel/xenforo-phpstan": "^0.10.0",
+                "hampel/xenforo-phpstan": "^0.11.0",
                 "league/flysystem": "^1.1.4",
                 "league/flysystem-memory": "^1.0",
                 "nesbot/carbon": "^2.73|^3.0",
@@ -160,7 +160,7 @@
                 "xenforo-ltd/xf-cs-fixer": "^1.2"
             },
             "suggest": {
-                "hampel/xenforo-phpstan": "^0.10 - with extension.neon included, PHPStan types the entity makeEntity() and createEntity() return",
+                "hampel/xenforo-phpstan": "^0.11 - with extension.neon included, PHPStan types the entity makeEntity() and createEntity() return",
                 "league/flysystem-memory": "^1.0 - required when swapping out filesystems",
                 "nesbot/carbon": "Gives better control when dealing with time."
             },
@@ -193,8 +193,8 @@
                 "issues": "https://github.com/hampel/xenforo-test-framework/issues",
                 "source": "https://github.com/hampel/xenforo-test-framework"
             },
-            "time": "2026-11-10T20:18:15+00:00",
-            "published-time": "2026-11-10T20:35:19+00:00"
+            "time": "2026-11-30T00:38:03+00:00",
+            "published-time": "2026-11-30T00:43:09+00:00"
         },
         {
             "name": "mockery/mockery",
@@ -342,16 +342,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -393,10 +393,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00",
-            "published-time": "2026-09-13T18:53:16+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         },
         {
             "name": "phar-io/manifest",
