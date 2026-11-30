@@ -150,7 +150,7 @@ the answer. The examples leave it out where it says nothing more.
 **A window includes `since` and excludes `until`.** Windows laid end to end, each `until` the next
 `since`, count everything once, so their counts add up exactly: that is how a period longer than an
 endpoint allows is asked for in pieces. Left out, `until` is the second after `now`, so whatever
-happened this second is counted. Before `1.0.0a11` both ends were included.
+happened this second is counted.
 
 ## Error log summary
 
@@ -1068,11 +1068,11 @@ XenForo's own version and the PHP version.
             "is_installed": true,
             "active": true,
             "is_legacy": false,
-            "version_id": 1000011,
-            "version_string": "1.0.0a1",
+            "version_id": 1000031,
+            "version_string": "1.0.0b1",
             "files_available": true,
-            "files_version_id": 1000011,
-            "files_version_string": "1.0.0a1",
+            "files_version_id": 1000031,
+            "files_version_string": "1.0.0b1",
             "can_upgrade": false,
             "has_pending_changes": false,
             "is_processing": false,
@@ -1116,8 +1116,8 @@ API. A forum where none declares answers with an empty list:
         {
             "addon_id": "Hampel/AdminApi",
             "title": "Admin API: read-only operational endpoints",
-            "version_id": 1000026,
-            "version_string": "1.0.0a16",
+            "version_id": 1000031,
+            "version_string": "1.0.0b1",
             "checks": 8,
             "api_checks": 7
         }
@@ -1130,7 +1130,7 @@ With `addon_id`, that add-on's checks, in order:
 ```json
 {
     "add_on": {"addon_id": "Hampel/AdminApi", "title": "Admin API: read-only operational endpoints",
-        "version_id": 1000026, "version_string": "1.0.0a16"},
+        "version_id": 1000031, "version_string": "1.0.0b1"},
     "checks": [
         {"id": "routes", "label": "Routes", "outcome": "ok",
             "rows": {"ok": 1, "warn": 0, "fail": 0, "skipped": 0}},
@@ -1727,8 +1727,10 @@ and harder to build anything on. Three commands plant faults on purpose, so that
 something real for every endpoint to describe: errors raised by real requests with members behind
 them, jobs left waiting, an overdue cron entry, and an add-on whose upgrade never finished.
 
-**They are for a test forum, and they refuse to plant anything unless that forum says so.** Add
-this to `src/config.php`, and only where errors appearing in the log is what you want:
+**They are for a test forum, never one people use, and they refuse to plant anything unless that
+forum says so.** What they plant is real: member accounts that can log in, a page that anyone with
+its address can open, and errors in the log. Add this to `src/config.php`, and only where errors
+appearing in the log is what you want:
 
 ```php
 $config['hampelAdminApi']['faults'] = true;
@@ -1793,9 +1795,6 @@ Every refusal of access is a `403`, so read the error `code` rather than the sta
 | `hampel_adminapi_admin_permission_required` | the key's user does not hold an administrator permission the endpoint needs: *Use the Admin API*, or the XenForo permission a member lookup needs; the message names it |
 | `you_must_be_super_admin_to_access_this_page` | the administrators endpoint, or the admin log's entries, asked for by someone who is not a super administrator |
 | `do_not_have_permission` | XenForo's own check, before this add-on's: the key's user cannot view the forum, or its state is not *Valid* on a forum that guests cannot view |
-
-Before `1.0.0a13` a missing administrator permission was answered with `do_not_have_permission`,
-the same code as XenForo's own refusal.
 
 The add-on checks endpoint answers `404` with `hampel_adminapi_addon_not_found` for an add-on that
 is not installed, `409` with `hampel_adminapi_addon_inactive` for one that is switched off, and
