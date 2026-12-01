@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 Beta 2 (unreleased)
+## 1.0.0 Beta 2 (2026-12-01)
 
 - the add-on now links to its support thread on xenforo.com from the add-on list in the control
   panel
