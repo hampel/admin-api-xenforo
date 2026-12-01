@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d15d6fad72a2a4d02f0c89242de00af2",
+    "content-hash": "d13d69f82b5761e3f7736d3f1643f60e",
     "packages": [],
     "packages-dev": [
         {
@@ -65,16 +65,16 @@
         },
         {
             "name": "hampel/xenforo-phpstan",
-            "version": "0.11.15",
+            "version": "1.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hampel/xenforo-phpstan.git",
-                "reference": "6e0fa6cc44dcc02599b24c5bdc45618f276ef4bd"
+                "reference": "898bfedbaf3e0349193f769b7aedca3011acfc37"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hampel/xenforo-phpstan/zipball/6e0fa6cc44dcc02599b24c5bdc45618f276ef4bd",
-                "reference": "6e0fa6cc44dcc02599b24c5bdc45618f276ef4bd",
+                "url": "https://api.github.com/repos/hampel/xenforo-phpstan/zipball/898bfedbaf3e0349193f769b7aedca3011acfc37",
+                "reference": "898bfedbaf3e0349193f769b7aedca3011acfc37",
                 "shasum": ""
             },
             "require": {
@@ -125,21 +125,21 @@
                 "issues": "https://github.com/hampel/xenforo-phpstan/issues",
                 "source": "https://github.com/hampel/xenforo-phpstan"
             },
-            "time": "2026-11-30T01:01:30+00:00",
-            "published-time": "2026-11-30T01:08:48+00:00"
+            "time": "2026-11-30T22:54:18+00:00",
+            "published-time": "2026-11-30T23:10:50+00:00"
         },
         {
             "name": "hampel/xenforo-test-framework",
-            "version": "5.44.1",
+            "version": "5.45.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hampel/xenforo-test-framework.git",
-                "reference": "b676fd32e187f04337669d2101b52fa93db2a779"
+                "reference": "1ef9a4e8469be43413562b7a26258ef357c1e8f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hampel/xenforo-test-framework/zipball/b676fd32e187f04337669d2101b52fa93db2a779",
-                "reference": "b676fd32e187f04337669d2101b52fa93db2a779",
+                "url": "https://api.github.com/repos/hampel/xenforo-test-framework/zipball/1ef9a4e8469be43413562b7a26258ef357c1e8f2",
+                "reference": "1ef9a4e8469be43413562b7a26258ef357c1e8f2",
                 "shasum": ""
             },
             "require": {
@@ -151,7 +151,7 @@
                 "league/flysystem-memory": ">=2.0"
             },
             "require-dev": {
-                "hampel/xenforo-phpstan": "^0.11.0",
+                "hampel/xenforo-phpstan": "^1.0",
                 "league/flysystem": "^1.1.4",
                 "league/flysystem-memory": "^1.0",
                 "nesbot/carbon": "^2.73|^3.0",
@@ -160,7 +160,7 @@
                 "xenforo-ltd/xf-cs-fixer": "^1.2"
             },
             "suggest": {
-                "hampel/xenforo-phpstan": "^0.11 - with extension.neon included, PHPStan types the entity makeEntity() and createEntity() return",
+                "hampel/xenforo-phpstan": "^1.0 - with extension.neon included, PHPStan types the entity makeEntity() and createEntity() return",
                 "league/flysystem-memory": "^1.0 - required when swapping out filesystems",
                 "nesbot/carbon": "Gives better control when dealing with time."
             },
@@ -193,8 +193,8 @@
                 "issues": "https://github.com/hampel/xenforo-test-framework/issues",
                 "source": "https://github.com/hampel/xenforo-test-framework"
             },
-            "time": "2026-11-30T00:38:03+00:00",
-            "published-time": "2026-11-30T00:43:09+00:00"
+            "time": "2026-12-01T00:00:57+00:00",
+            "published-time": "2026-12-01T00:56:11+00:00"
         },
         {
             "name": "mockery/mockery",
