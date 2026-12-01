@@ -491,6 +491,16 @@ To confirm the gate tests are real, remove one of the three calls in
 tests fail without the first, four without the second, three without the third. Across the whole
 suite it is 11, 30 and 11. Measured 2026-11-07.
 
+**Before a release the suite runs twice, on the development forum and in a bare sandbox.** For
+`1.0.0b2`, on 2026-12-01, both ran XenForo 2.3.13 on PHP 8.5: 470 tests and no skips in each,
+with 4,517 assertions on the development forum and 3,717 in the sandbox. The gap is the tests that
+loop over what the forum has, its options, add-ons and log rows, and a bare forum has fewer.
+
+**Give the sandbox's database a password that is not a word first.** Its default is `password`,
+and two tests check that the database password appears nowhere in an answer, where it matches
+the key `db.password` and fails. Change it with `SET PASSWORD` in the database and
+`$config['db']['password']` in `src/config.override.php`.
+
 ## Proved on a clean forum
 
 **Every gate has been seen to hold over HTTP, with real keys**, where XenForo derives the visitor
