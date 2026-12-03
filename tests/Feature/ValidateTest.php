@@ -93,6 +93,8 @@ class ValidateTest extends TestCase
 
 	public function test_this_add_ons_own_checks_run_and_only_outcomes_come_back() : void
 	{
+		$this->usesRealErrorLog();
+
 		$before = $this->highestErrorId();
 
 		$result = $this->validate(['addon_id' => 'Hampel/AdminApi']);
@@ -180,6 +182,8 @@ class ValidateTest extends TestCase
 
 	public function test_a_check_that_throws_or_answers_wrongly_fails_and_logs_nothing() : void
 	{
+		$this->usesRealErrorLog();
+
 		$this->declare([
 			'throws' => ['label' => 'Throws', 'method' => 'throws', 'api' => true],
 			'scalar' => ['label' => 'Scalar', 'method' => 'scalar', 'api' => true],

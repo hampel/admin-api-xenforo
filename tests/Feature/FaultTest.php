@@ -279,6 +279,8 @@ class FaultTest extends TestCase
 
 	public function test_cleaning_removes_every_planted_row_and_what_the_jobs_left() : void
 	{
+		$this->usesRealErrorLog();
+
 		$db = $this->app()->db();
 		$counts = function () use ($db)
 		{

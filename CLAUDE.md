@@ -260,6 +260,10 @@ The rules that hold in every tier, and the aggregate tier's own:
   server error log, so they run in a sandbox: `TESTING.md` has how.
 - **A test only adds rows.** The suite runs on the forum's real tables inside a transaction, and
   `emptyTable()` is a `TRUNCATE` that commits it. `TESTING.md` has the incident.
+- **A test about what the code wrote to `xf_error_log` calls `$this->usesRealErrorLog()` first.**
+  From test framework 5.46.0 every test starts with the error fake installed, so the code's
+  errors never reach the table, and an assertion that nothing was written passes whatever the
+  code does. A test that inserts its own rows and reads them back needs no call.
 - **`composer.json` holds dev dependencies only.** `addon.json` has no `composer_autoload`, and
   `build.json` strips `vendor/` from a release.
 

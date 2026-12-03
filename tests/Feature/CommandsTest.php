@@ -502,6 +502,8 @@ class CommandsTest extends TestCase
 
 	public function test_unattended_writes_nothing_to_the_error_log() : void
 	{
+		$this->usesRealErrorLog();
+
 		$db = $this->app()->db();
 		$before = (int) $db->fetchOne('SELECT COALESCE(MAX(error_id), 0) FROM xf_error_log');
 
@@ -516,6 +518,8 @@ class CommandsTest extends TestCase
 	 */
 	public function test_the_probe_leaves_nothing_behind() : void
 	{
+		$this->usesRealErrorLog();
+
 		$this->plantKey(['hampel_admin_api:error_log']);
 
 		[$exit, $display] = $this->validate([]);
@@ -564,6 +568,8 @@ class CommandsTest extends TestCase
 
 	public function test_config_changes_nothing() : void
 	{
+		$this->usesRealErrorLog();
+
 		$db = $this->app()->db();
 		$state = function () use ($db)
 		{

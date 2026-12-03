@@ -1,7 +1,7 @@
 {
     "license": "MIT",
     "require-dev": {
-        "hampel/xenforo-test-framework": "^5.34",
+        "hampel/xenforo-test-framework": "^5.46",
         "phpunit/phpunit": "^12.0",
         "hampel/xenforo-phpstan": "^1.0"
     },
